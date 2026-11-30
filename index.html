@@ -9,8 +9,8 @@
 <link rel="canonical" href="https://www.orwpolonez.pl/">
 <meta name="theme-color" content="#0b2f4a">
 <link rel="icon" href="img/znak.svg" type="image/svg+xml">
-<link rel="preload" as="image" type="image/webp" href="img/hero-m-720.webp" imagesrcset="img/hero-m-480.webp 480w, img/hero-m-720.webp 720w, img/hero-m-960.webp 960w" imagesizes="100vw" media="(max-width: 700px)" fetchpriority="high">
-<link rel="preload" as="image" type="image/webp" href="img/hero-1920.webp" imagesrcset="img/hero-960.webp 960w, img/hero-1440.webp 1440w, img/hero-1920.webp 1920w, img/hero-2560.webp 2560w, img/hero-3024.webp 3024w" imagesizes="100vw" media="(min-width: 701px)" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" href="img/hero-960.webp" imagesrcset="img/hero-960.webp 960w, img/hero-1440.webp 1440w" imagesizes="200vw" media="(max-width: 700px)" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" href="img/hero-1920.webp" imagesrcset="img/hero-960.webp 960w, img/hero-1440.webp 1440w, img/hero-1920.webp 1920w, img/hero-2560.webp 2560w, img/hero-3048.webp 3048w" imagesizes="100vw" media="(min-width: 701px)" fetchpriority="high">
 <link rel="preload" href="fonts/lora-rdzen.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/figtree-rdzen.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -55,15 +55,15 @@ p{margin:0 0 1em}
 /* hero */
 .hero{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;color:#fff;background:var(--morze)}
 .hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero picture img{object-position:50% 60%}
-.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(6,24,40,.55) 0,rgba(6,24,40,.35) 45%,rgba(6,24,40,0) 75%),linear-gradient(180deg,rgba(6,24,40,.74) 0,rgba(6,24,40,.42) 20%,rgba(6,24,40,.6) 40%,rgba(6,24,40,.86) 70%,rgba(6,24,40,.95) 100%)}
+.hero picture img{object-position:50% 70%}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(6,24,40,.7) 0,rgba(6,24,40,0) 100px)}
 .hero-tresc{position:relative;z-index:2;padding:120px 0 0}
 .hero h1{color:#fff;font-size:clamp(34px,5.4vw,66px);max-width:15em;margin:0 0 18px;text-shadow:0 2px 18px rgba(0,0,0,.35)}
 .hero h1 span{display:block;font-size:.56em;font-weight:500;margin-top:.35em;color:#fff}
 .hero p.lead{font-size:clamp(18px,1.6vw,21px);max-width:36em;margin:0 0 28px;color:#fff}
 .hero .cta{display:flex;flex-wrap:wrap;gap:12px}
 /* mierzeja: Baltyk - Polonez - Jamno */
-.mierzeja{position:relative;z-index:2;margin-top:44px;border-top:1px solid rgba(255,255,255,.35);padding:18px 0 26px}
+.mierzeja{position:relative;z-index:2;margin-top:44px;border-top:1px solid rgba(255,255,255,.35);padding:18px 0 26px;background:rgba(7,31,51,.86)}
 .mierzeja ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:14px}
 .mierzeja li{font-size:16px;color:#fff}
 .mierzeja li b{display:block;font:700 22px/1.1 "Lora",Georgia,serif}
@@ -180,7 +180,8 @@ footer .dol{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-b
 .wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
 @media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
 /* responsywnosc */
-@media (min-width:1200px){.hero::before{background:linear-gradient(90deg,rgba(6,24,40,.6) 0,rgba(6,24,40,.35) 40%,rgba(6,24,40,0) 70%),linear-gradient(180deg,rgba(6,24,40,.62) 0,rgba(6,24,40,.2) 18%,rgba(6,24,40,.55) 36%,rgba(6,24,40,.8) 62%,rgba(6,24,40,.93) 100%)}}
+@media (max-width:700px){.hero{justify-content:flex-start}.hero::before{background:linear-gradient(180deg,rgba(6,24,40,.88) 0,rgba(6,24,40,.78) 64px,rgba(6,24,40,0) 120px)}.hero picture{position:relative;display:block;inset:auto;height:max(170px,calc(100svh - 590px));flex:none}.hero picture img{object-position:80% 62%}.hero picture::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:80px;background:linear-gradient(180deg,rgba(11,47,74,0),#0b2f4a)}.hero-tresc{padding-top:0!important;margin-top:-34px;flex:1;display:flex;flex-direction:column}.hero-tresc>.mierzeja{margin-top:auto}.hero-tresc>.w{padding-bottom:26px}}
+@media (min-width:701px){.hero::before{background:linear-gradient(90deg,rgba(6,24,40,.92) 0,rgba(6,24,40,.9) max(calc(50% + 200px),760px),rgba(6,24,40,0) max(calc(50% + 480px),1020px)),linear-gradient(180deg,rgba(6,24,40,.6) 0,rgba(6,24,40,0) 130px)}.hero h1{font-size:clamp(40px,3.8vw,56px);max-width:14em}.hero p.lead{max-width:30em}.mierzeja{background:rgba(7,31,51,.9)}}
 @media (max-width:1060px){
  .menu{display:none;position:absolute;top:76px;left:12px;right:12px;flex-direction:column;align-items:stretch;background:var(--morze);border-radius:8px;padding:10px;box-shadow:0 14px 40px rgba(0,0,0,.35)}
  .menu.otwarte{display:flex}
@@ -203,6 +204,7 @@ footer .dol{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-b
  .logo b{font-size:22px}
  .logo small{font-size:12px}
  .hero-tresc{padding-top:96px}
+ .hero h1{font-size:30px}
  .hero h1{margin-bottom:14px}
  .hero p.lead{margin-bottom:22px}
  .hero .cta .btn{flex:1 1 100%}
@@ -245,13 +247,13 @@ footer .dol{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-b
 <main id="start">
 <section class="hero" aria-label="Powitanie" style="padding:0">
  <picture>
-  <source media="(max-width: 700px)" type="image/webp" srcset="img/hero-m-480.webp 480w, img/hero-m-720.webp 720w, img/hero-m-960.webp 960w, img/hero-m-1280.webp 1280w" sizes="100vw">
-  <img src="img/hero-1920.webp" srcset="img/hero-960.webp 960w, img/hero-1440.webp 1440w, img/hero-1920.webp 1920w, img/hero-2560.webp 2560w, img/hero-3024.webp 3024w" sizes="100vw" width="1920" height="1143" alt="Zejście przez wydmę na szeroką bałtycką plażę" fetchpriority="high" decoding="async">
+  <source media="(max-width: 700px)" type="image/webp" srcset="img/hero-960.webp 960w, img/hero-1440.webp 1440w" sizes="200vw">
+  <img src="img/hero-1920.webp" srcset="img/hero-960.webp 960w, img/hero-1440.webp 1440w, img/hero-1920.webp 1920w, img/hero-2560.webp 2560w, img/hero-3048.webp 3048w" sizes="100vw" width="1920" height="1282" alt="Słoneczna bałtycka plaża z falochronami i łodzią ratowniczą" fetchpriority="high" decoding="async">
  </picture>
  <div class="hero-tresc">
   <div class="w">
    <h1>Ośrodek rehabilitacyjno-wypoczynkowy w Mielnie <span>Dwa tygodnie między morzem a jeziorem Jamno</span></h1>
-   <p class="lead">14-dniowe turnusy rehabilitacyjne z dofinansowaniem PFRON i wczasy nad Bałtykiem. Trzy zabiegi dziennie, domowa kuchnia i opieka, przy której goście wracają do nas co roku.</p>
+   <p class="lead">14-dniowe turnusy rehabilitacyjne z dofinansowaniem PFRON i wczasy nad Bałtykiem. Trzy zabiegi dziennie i domowa kuchnia.</p>
    <div class="cta">
     <a class="btn btn-cz" href="#turnusy">Turnusy 2027 i ceny</a>
     <a class="btn btn-bl" href="tel:+48725605444"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 2.5 9.4 6c.4.5.4 1.2 0 1.7L7.8 9.6c1.3 2.6 3.9 5.2 6.6 6.6l1.9-1.6c.5-.4 1.2-.4 1.7 0l3.5 2.8c.5.4.6 1.1.2 1.6l-1.6 2.2c-.6.8-1.6 1.1-2.5.8C10.6 20 4 13.4 2 6.4c-.3-.9 0-1.9.8-2.5L5 2.3c.5-.4 1.2-.3 1.6.2z" fill="currentColor"/></svg>Zadzwoń: 725 605 444</a>
